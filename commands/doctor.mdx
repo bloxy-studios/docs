@@ -26,7 +26,7 @@ groot doctor [dir] [flags]
     Ensures there is no nested `bun.lock`, `package-lock.json`, or `yarn.lock` inside any scaffold directory — groot workspaces are single-lockfile by convention.
   </Card>
   <Card title="Port collisions" icon="network-wired">
-    Detects scaffolds whose dev servers share the same port number. Both Elysia and Hono default to port 3001; this check catches that and similar pairings.
+    Detects scaffolds whose dev servers share the same port number. Elysia, Hono, and Fastify all default to port 3001; this check catches that and similar pairings.
   </Card>
   <Card title="groot.json validity" icon="file-code">
     Validates `groot.json` against the manifest schema and confirms it is consistent with what actually exists on disk — no phantom or missing scaffold directories.
